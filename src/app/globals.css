@@ -1,0 +1,754 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter-tight), "Inter Tight", system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), "IBM Plex Mono", ui-monospace, monospace;
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-mid: var(--mid);
+  --color-line: var(--line);
+  --color-surface: var(--surface);
+  --color-link: var(--link);
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #0a0a0b;
+  --ink: #f4f1ea;
+  --ink-rgb: 244, 241, 234;
+  --mid: #a3a19b;
+  --line: rgba(244, 241, 234, 0.14);
+  --surface: #131316;
+  --surface-elevated: #1a1a1f;
+  --link: #8fb4ff;
+}
+
+:root[data-theme="light"],
+:root:has(> head > meta[name="color-scheme"][content="light"]) {
+  color-scheme: light;
+  --bg: #ffffff;
+  --ink: #0b1d3a;
+  --ink-rgb: 11, 29, 58;
+  --mid: #4a5a75;
+  --line: #dbe3ef;
+  --surface: #f5f8fc;
+  --surface-elevated: #eaf0f8;
+  --link: #2457c5;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-inter-tight), "Inter Tight", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  a {
+    color: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--link);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+}
+
+/* ---------- Skip Link ---------- */
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 100;
+  background: var(--ink);
+  color: var(--bg);
+  padding: 10px 16px;
+  border-radius: 99px;
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.skip:focus {
+  top: 12px;
+}
+
+/* ---------- Native <progress> Styling (Modern Web Guidance) ---------- */
+progress.hst-progress {
+  display: block;
+  width: 100%;
+  height: 8px;
+  appearance: none;
+  border: 0 solid;
+  border-radius: 1e5px;
+  overflow: clip;
+  background: var(--line);
+}
+
+progress.hst-progress::-webkit-progress-bar {
+  background: transparent;
+}
+
+progress.hst-progress::-webkit-progress-value {
+  background: color-mix(in srgb, var(--c, var(--link)) 62%, var(--ink));
+  border-radius: 1e5px;
+  transition: inline-size 0.3s ease;
+}
+
+progress.hst-progress::-moz-progress-bar {
+  background: color-mix(in srgb, var(--c, var(--link)) 62%, var(--ink));
+  border-radius: 1e5px;
+  transition: inline-size 0.3s ease;
+}
+
+/* ---------- Adegan 3D Landing ---------- */
+.hst-track {
+  height: 100vh;
+  height: 100svh;
+  position: relative;
+}
+
+.hst-stage {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.hst-hl {
+  position: absolute;
+  left: 0;
+  right: 0;
+  font-weight: 400;
+  font-size: clamp(40px, 6.7vw, 130px);
+  line-height: 1;
+  letter-spacing: -0.055em;
+  white-space: nowrap;
+  text-align: center;
+  will-change: transform;
+}
+
+.hst-l1 {
+  top: calc(50% - 0.98em);
+}
+
+.hst-l2 {
+  top: calc(50% + 0.03em);
+}
+
+.hst-l1 span,
+.hst-l2 span {
+  display: inline-block;
+}
+
+.hst-l1 span {
+  margin-right: 15vw;
+}
+
+.hst-l2 span {
+  margin-left: 15vw;
+}
+
+.hst-cap {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 15em;
+  text-align: center;
+  font-size: clamp(10px, 0.8vw, 13px);
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.hst-gl {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.hst-top {
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  top: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.hst-glow {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 42%;
+  background: linear-gradient(
+    rgba(var(--ink-rgb), 0.1),
+    rgba(var(--ink-rgb), 0)
+  );
+  pointer-events: none;
+}
+
+.hst-cross {
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  top: 37.5%;
+  height: 1px;
+  background: var(--line);
+  pointer-events: none;
+}
+
+.hst-cross i {
+  position: absolute;
+  left: 50%;
+  top: -0.62em;
+  margin-left: -0.3em;
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 13px;
+  font-style: normal;
+  color: var(--mid);
+  background: var(--bg);
+  padding: 0 0.3em;
+  line-height: 1.2;
+}
+
+.hst-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-decoration: none;
+  pointer-events: auto;
+}
+
+.hst-logo-badge {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid rgba(var(--ink-rgb), 0.55);
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.hst-acts {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  pointer-events: auto;
+}
+
+.hst-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  height: 36px;
+  padding: 0 15px;
+  border: 1px solid rgba(var(--ink-rgb), 0.55);
+  border-radius: 99px;
+  background: transparent;
+  color: var(--ink);
+  text-decoration: none;
+  font-family: var(--font-inter-tight), "Inter Tight", system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+
+.hst-pill:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.hst-pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.hst-hint {
+  position: absolute;
+  left: 50%;
+  top: 33px;
+  transform: translateX(-50%);
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  text-decoration: none;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  z-index: 2;
+  white-space: nowrap;
+}
+
+.hst-bot {
+  position: absolute;
+  left: 32px;
+  right: 32px;
+  bottom: 26px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: end;
+  font-size: 13px;
+  line-height: 1.4;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.hst-bot p {
+  color: var(--ink);
+  max-width: 22em;
+}
+
+.hst-bot-mid {
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+}
+
+.hst-bot-mid s {
+  text-decoration: none;
+  color: var(--mid);
+  margin: 0 0.9em;
+}
+
+.hst-bot-r {
+  justify-self: end;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  pointer-events: auto;
+  cursor: pointer;
+  padding: 6px 0;
+}
+
+.hst-bot-r::after {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--ink);
+}
+
+.hst-rule {
+  position: absolute;
+  left: 3.5vw;
+  right: 3.5vw;
+  top: 50%;
+  height: 1px;
+  background: var(--line);
+  transform-origin: left;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+.hst-card-tooltip {
+  position: absolute;
+  left: 0;
+  top: 0;
+  padding: 6px 11px;
+  background: var(--ink);
+  color: var(--bg);
+  border-radius: 99px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.16s;
+  white-space: nowrap;
+  z-index: 3;
+}
+
+.hst-controls {
+  position: absolute;
+  left: 50%;
+  top: 26px;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 3;
+  pointer-events: auto;
+}
+
+.hst-ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--mid);
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.2s, color 0.2s, background 0.2s;
+}
+
+.hst-ctrl-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.hst-ctrl-btn[aria-pressed="true"] {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.hst-timeline-bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--line);
+  z-index: 3;
+  pointer-events: none;
+}
+
+.hst-timeline-fill {
+  height: 100%;
+  width: 100%;
+  background: var(--ink);
+  transform-origin: left;
+  transform: scaleX(0);
+}
+
+@media (max-width: 900px) {
+  .hst-bot {
+    grid-template-columns: 1fr auto;
+  }
+  .hst-bot-mid {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .hst-top {
+    left: 18px;
+    right: 18px;
+    top: 18px;
+  }
+  .hst-bot {
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+  }
+  .hst-controls {
+    top: auto;
+    bottom: 72px;
+  }
+  .hst-hint {
+    display: none;
+  }
+  .hst-bot p {
+    max-width: 17em;
+    font-size: 12px;
+  }
+  .hst-logo-text {
+    display: none;
+  }
+}
+
+/* Tanpa gerak: grid akhir langsung tampil */
+.hst-reduce .hst-track {
+  height: 100vh;
+  height: 100svh;
+}
+
+.hst-reduce .hst-hint,
+.hst-reduce .hst-cross,
+.hst-reduce .hst-glow {
+  display: none;
+}
+
+.hst-reduce .hst-stage::before {
+  content: "Menyala untuk Hulu Sungai Tengah";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: clamp(88px, 12vh, 140px);
+  text-align: center;
+  font-size: clamp(28px, 4.2vw, 58px);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  padding: 0 24px;
+  z-index: 1;
+}
+
+/* Tanpa WebGL: judul biasa */
+.hst-nogl .hst-track {
+  height: auto;
+}
+
+.hst-nogl .hst-stage {
+  position: relative;
+  height: auto;
+  min-height: 70svh;
+  display: grid;
+  place-content: center;
+  padding: 110px 0 90px;
+}
+
+.hst-nogl .hst-hl {
+  position: static;
+  transform: none !important;
+  white-space: normal;
+  padding: 0 24px;
+}
+
+.hst-nogl .hst-l1 span,
+.hst-nogl .hst-l2 span {
+  margin: 0;
+}
+
+.hst-nogl .hst-cap,
+.hst-nogl .hst-glow,
+.hst-nogl .hst-cross,
+.hst-nogl .hst-rule,
+.hst-nogl .hst-gl {
+  display: none;
+}
+
+/* ---------- Landing Sections ---------- */
+.hst-wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5.7vw, 82px);
+}
+
+.hst-sec {
+  padding: clamp(64px, 9vw, 112px) 0;
+  background: var(--bg);
+  position: relative;
+}
+
+.hst-sec.alt {
+  background: var(--surface);
+}
+
+.hst-eyebrow {
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: var(--mid);
+  text-transform: uppercase;
+}
+
+.hst-h2 {
+  font-size: clamp(30px, 4.2vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+  font-weight: 500;
+  margin: 14px 0 18px;
+  max-width: 18ch;
+  text-wrap: balance;
+}
+
+.hst-lead {
+  max-width: 60ch;
+  color: var(--mid);
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+.hst-prog-grid {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: 16px;
+  margin-top: 48px;
+}
+
+.hst-prog {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--c);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  scroll-margin-top: 32px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.hst-prog:hover {
+  border-color: color-mix(in srgb, var(--c) 55%, var(--line));
+}
+
+.hst-prog-no {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--c);
+  color: var(--on);
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  font-size: 22px;
+}
+
+.hst-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  height: 52px;
+  padding: 0 26px;
+  border-radius: 99px;
+  border: 1px solid var(--ink);
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.hst-btn:hover {
+  background: transparent;
+  color: var(--ink);
+}
+
+.hst-btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.hst-btn.ghost:hover {
+  border-color: var(--ink);
+}
+
+.hst-live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2e9e5b;
+  display: inline-block;
+}
+
+/* ---------- Leaflet Theme Integration ---------- */
+.leaflet-container {
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-inter-tight), "Inter Tight", system-ui, sans-serif;
+  background: var(--bg);
+}
+
+.leaflet-container img.leaflet-tile {
+  max-width: none !important;
+  max-height: none !important;
+}
+
+.hst-map-dark .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(93%) contrast(92%)
+    saturate(85%);
+}
+
+.hst-kec-label {
+  background: color-mix(in srgb, var(--bg) 82%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  color: var(--ink);
+  font-family: var(--font-ibm-plex-mono), "IBM Plex Mono", monospace;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  padding: 2px 7px;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+/* Saat peta di-zoom jauh, label kecamatan hanya menampilkan jumlah titik agar tidak bertumpuk */
+.hst-zoom-far .hst-kec-name {
+  display: none;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+}
+
+.leaflet-popup-close-button {
+  color: var(--mid) !important;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+}
+
+.leaflet-bar a {
+  background-color: var(--surface) !important;
+  color: var(--ink) !important;
+  border-color: var(--line) !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: var(--surface-elevated) !important;
+}
+
+.leaflet-control-attribution {
+  background: color-mix(in srgb, var(--bg) 80%, transparent) !important;
+  color: var(--mid) !important;
+  font-size: 10px !important;
+}
+
+.leaflet-control-attribution a {
+  color: var(--ink) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

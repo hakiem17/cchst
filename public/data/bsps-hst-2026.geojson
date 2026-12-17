@@ -1,0 +1,6980 @@
+{
+ "type": "FeatureCollection",
+ "name": "BSPS Hulu Sungai Tengah 2026",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.39083,
+     -2.553004
+    ]
+   },
+   "properties": {
+    "id": "05dceace-6264-4a0e-9321-0116d1e74250",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.395574,
+     -2.545146
+    ]
+   },
+   "properties": {
+    "id": "0736c902-3a9c-42a0-b0a7-d95df4f5502b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.399773,
+     -2.553559
+    ]
+   },
+   "properties": {
+    "id": "0ad15fad-daf2-4ee5-93a9-b06f903d505a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.391105,
+     -2.531689
+    ]
+   },
+   "properties": {
+    "id": "19bdd79a-5178-4acf-8ea5-8a2d4964eb70",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.38973,
+     -2.58377
+    ]
+   },
+   "properties": {
+    "id": "2314364b-fd78-4a72-8afd-b9ab5ac2057a",
+    "progres_fisik": "",
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.389524,
+     -2.520855
+    ]
+   },
+   "properties": {
+    "id": "27fdee81-305f-4cd5-ab1b-914801c9f15c",
+    "progres_fisik": "",
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.401976,
+     -2.546245
+    ]
+   },
+   "properties": {
+    "id": "300dc109-cbb3-4702-bf01-61c50267f039",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.400007,
+     -2.547056
+    ]
+   },
+   "properties": {
+    "id": "3ce0e24d-0a02-4f3f-8f58-e237011d0363",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.3999265,
+     -2.552849
+    ]
+   },
+   "properties": {
+    "id": "4da4043f-005c-4ce8-9977-e1913752ad85",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.376872,
+     -2.590162
+    ]
+   },
+   "properties": {
+    "id": "51c40211-f27a-4d0d-a46d-097ae911aec7",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.38694806,
+     -2.55478167
+    ]
+   },
+   "properties": {
+    "id": "6afb6b3d-ba36-49bf-8f50-87875c618646",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.39083,
+     -2.54625
+    ]
+   },
+   "properties": {
+    "id": "7438bcce-3d6e-408c-9896-d7cd15f847e7",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.396084,
+     -2.568582
+    ]
+   },
+   "properties": {
+    "id": "80312096-46af-46a7-8b30-9bdb4491cf05",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.399853,
+     -2.553339
+    ]
+   },
+   "properties": {
+    "id": "80fbdd3f-b1ac-4359-b267-174379d32182",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.399959,
+     -2.550772
+    ]
+   },
+   "properties": {
+    "id": "86f45836-e09e-42a2-bc28-06adf555be0a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.399447,
+     -2.5528
+    ]
+   },
+   "properties": {
+    "id": "872aaa52-c104-4b57-93f2-fc2d65de627e",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.370749,
+     -2.592049
+    ]
+   },
+   "properties": {
+    "id": "8fb5a95a-de70-40b4-8550-6a39220f4272",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.385005,
+     -2.578097
+    ]
+   },
+   "properties": {
+    "id": "902c52ac-bcdb-4395-8464-d5ea6a250d29",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.38986,
+     -2.54628
+    ]
+   },
+   "properties": {
+    "id": "91ed6fd6-4914-4588-a7c7-d53341d86605",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.357167,
+     -2.598255
+    ]
+   },
+   "properties": {
+    "id": "9a3c5d01-abe0-4723-9f89-fc407f92aded",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.386333,
+     -2.546999
+    ]
+   },
+   "properties": {
+    "id": "a51dbe31-a67c-4e9f-90b0-9c0f534572d4",
+    "progres_fisik": "",
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.403904,
+     -2.565733
+    ]
+   },
+   "properties": {
+    "id": "b2415b45-15d5-45b8-a0cf-e188648fec08",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.398491,
+     -2.553005
+    ]
+   },
+   "properties": {
+    "id": "d91a6a4c-8ffa-409d-9541-490233e6d681",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.376222,
+     -2.575333
+    ]
+   },
+   "properties": {
+    "id": "ed9772d5-960e-4940-9e7c-6c26105bbd26",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.401461,
+     -2.546902
+    ]
+   },
+   "properties": {
+    "id": "efeaea07-a51e-47fb-9918-699d98ca5633",
+    "progres_fisik": 100,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.409396,
+     -2.576376
+    ]
+   },
+   "properties": {
+    "id": "f1abc984-451b-4baa-a2b3-4bc1dc623eb7",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.389497,
+     -2.616839
+    ]
+   },
+   "properties": {
+    "id": "fb5a20c2-34ac-4110-a6a3-564e94f8dc27",
+    "progres_fisik": 0,
+    "kecamatan_id": 630706,
+    "kecamatan": "BARABAI",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.487689,
+     -2.549051
+    ]
+   },
+   "properties": {
+    "id": "006f7996-2077-4568-b3ae-62068f99f643",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448477,
+     -2.556711
+    ]
+   },
+   "properties": {
+    "id": "00bc82a8-76ad-4345-ab3c-4884a7f0f16d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.414311,
+     -2.541622
+    ]
+   },
+   "properties": {
+    "id": "00fafae4-fa83-4d5d-bf2b-7b1dfe7f4367",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.273159,
+     -2.342096
+    ]
+   },
+   "properties": {
+    "id": "02efcbe5-a2c8-4f37-8604-5487f2372ff9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457167,
+     -2.572833
+    ]
+   },
+   "properties": {
+    "id": "0511e0a2-ce32-49fb-919d-21dd6a747283",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.460983,
+     -2.592889
+    ]
+   },
+   "properties": {
+    "id": "0654ec18-c4e3-419f-a9ea-4f08f335fa56",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.433904,
+     -2.578943
+    ]
+   },
+   "properties": {
+    "id": "07a9204b-af58-4ed2-b4da-80aa433060b4",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.433985,
+     -2.578534
+    ]
+   },
+   "properties": {
+    "id": "08018206-5934-49bc-ae79-a05147203024",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41552,
+     -2.57436
+    ]
+   },
+   "properties": {
+    "id": "096645f9-c924-4879-898b-b6ad3237a840",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42627,
+     -2.55828
+    ]
+   },
+   "properties": {
+    "id": "09cdcbd6-9199-46a3-b076-91b9e8d17a68",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457433,
+     -2.574182
+    ]
+   },
+   "properties": {
+    "id": "09f00daa-d170-4a57-93c0-7589f3fd8439",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42767,
+     -2.56925
+    ]
+   },
+   "properties": {
+    "id": "0a8e3319-1153-4873-b06e-3af98e261517",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42586,
+     -2.56354
+    ]
+   },
+   "properties": {
+    "id": "0c0ab1a3-1ea0-420a-8102-e74a2aea073a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.460411,
+     -2.589826
+    ]
+   },
+   "properties": {
+    "id": "0de56fac-6db8-4313-b2f6-b3e66c857c09",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.439211,
+     -2.561683
+    ]
+   },
+   "properties": {
+    "id": "0ee480a8-4e37-45d9-9d5f-0cb92e4befbf",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.411146,
+     -2.560369
+    ]
+   },
+   "properties": {
+    "id": "125d1cb5-1306-4053-bc9f-48821e172110",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.43883666,
+     -2.54307166
+    ]
+   },
+   "properties": {
+    "id": "128dfec7-b314-4fd3-8433-e8440fad4dca",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.441811,
+     -2.563355
+    ]
+   },
+   "properties": {
+    "id": "1406b24e-7128-4cce-b4a3-96625a9a71f7",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4538,
+     -2.578333
+    ]
+   },
+   "properties": {
+    "id": "16e94ed7-5c8c-401f-a0ed-e1d781f72816",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.410072,
+     -2.544258
+    ]
+   },
+   "properties": {
+    "id": "1888dd49-5cba-478c-8b11-ec72bbb19819",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.466887,
+     -2.565623
+    ]
+   },
+   "properties": {
+    "id": "194cc3c5-e670-4193-ad99-b3881bb4f9e0",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413689,
+     -2.538379
+    ]
+   },
+   "properties": {
+    "id": "19901158-d599-4e1c-8562-9f0e15f0d7c2",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448441,
+     -2.564194
+    ]
+   },
+   "properties": {
+    "id": "19de714e-34b8-458d-ad92-8483a43c15c5",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457503,
+     -2.572114
+    ]
+   },
+   "properties": {
+    "id": "1c4128da-92b1-43a6-9e77-a55aded2d79f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41927,
+     -2.57002
+    ]
+   },
+   "properties": {
+    "id": "22643abc-9c50-46ff-9fc5-94457ff35141",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.460367,
+     -2.569183
+    ]
+   },
+   "properties": {
+    "id": "23262a4d-f6b5-45e1-82f1-c9f99800578b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415628,
+     -2.555425
+    ]
+   },
+   "properties": {
+    "id": "2537ca8c-6d2b-4fd7-8d01-7d930b02a124",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413627,
+     -2.538311
+    ]
+   },
+   "properties": {
+    "id": "28a71af0-f603-44bd-83a4-4637376ad5d8",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415291,
+     -2.561612
+    ]
+   },
+   "properties": {
+    "id": "28ba894e-81db-4aea-a0a2-501e7f776662",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42369,
+     -2.56652
+    ]
+   },
+   "properties": {
+    "id": "28e3dee7-0945-4196-9c4b-4cc81773c6a8",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.455333,
+     -2.575744
+    ]
+   },
+   "properties": {
+    "id": "298ca922-3d11-41ca-9361-8d63d3775a75",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.458617,
+     -2.586899
+    ]
+   },
+   "properties": {
+    "id": "29f56c4b-47f5-45fd-9bf1-162188fdc806",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.450867,
+     -2.568817
+    ]
+   },
+   "properties": {
+    "id": "2b6ddcbf-715d-4d08-9510-a51bb094be66",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.456592,
+     -2.548922
+    ]
+   },
+   "properties": {
+    "id": "2f46502f-8df7-4e2f-bbc6-24eacb550bdc",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.422728,
+     -2.550401
+    ]
+   },
+   "properties": {
+    "id": "318d9e79-2845-4181-a47b-9acc5287b651",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46943,
+     -2.552859
+    ]
+   },
+   "properties": {
+    "id": "32f98a49-4206-4fa3-86fd-4c4ddbc4b914",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.458512,
+     -2.573559
+    ]
+   },
+   "properties": {
+    "id": "338eeddc-63e0-442b-b45e-c8c47365da7d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413111,
+     -2.536666
+    ]
+   },
+   "properties": {
+    "id": "35748bd5-4f1f-4365-b190-f18a9feb0fa6",
+    "progres_fisik": 30,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.443652,
+     -2.571842
+    ]
+   },
+   "properties": {
+    "id": "3a2bd25e-5db7-40cb-9ddd-4a0b8700f1ff",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448477,
+     -2.556788
+    ]
+   },
+   "properties": {
+    "id": "3bebcf07-9872-4aa0-8693-e6bd819d8484",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.410755,
+     -2.560465
+    ]
+   },
+   "properties": {
+    "id": "3c4519c0-b712-48ad-9d45-4b12d059cdbd",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.449778,
+     -2.569364
+    ]
+   },
+   "properties": {
+    "id": "3ec903cd-fffc-412f-9f8f-445d58ed7ce0",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.462794,
+     -2.545808
+    ]
+   },
+   "properties": {
+    "id": "4060bc13-81fe-419a-820f-08a163785cf5",
+    "progres_fisik": 30,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457168,
+     -2.572834
+    ]
+   },
+   "properties": {
+    "id": "414a520e-ca1d-44a4-978a-8db1faa9ec4d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.477845,
+     -2.552894
+    ]
+   },
+   "properties": {
+    "id": "435ed516-70e8-49a0-b3a7-24ef43bc65aa",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.460777,
+     -2.591885
+    ]
+   },
+   "properties": {
+    "id": "443ca1aa-bbe8-4d02-98bb-fbd2a276da10",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.428235,
+     -2.546489
+    ]
+   },
+   "properties": {
+    "id": "4457508c-b358-47ac-a95e-1ecf63ca8df9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.47832,
+     -2.552471
+    ]
+   },
+   "properties": {
+    "id": "44f09f78-c426-48b0-a582-29133926ee33",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.441435,
+     -2.544887
+    ]
+   },
+   "properties": {
+    "id": "4570f457-a21d-4503-b88b-66694c48101b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.43074666,
+     -2.5444899
+    ]
+   },
+   "properties": {
+    "id": "491532b1-5d6c-44b2-9662-1d3c4bd66afc",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.461418,
+     -2.592107
+    ]
+   },
+   "properties": {
+    "id": "491d25d8-f63e-4621-a7dc-31c9b97d2fcb",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448934,
+     -2.562934
+    ]
+   },
+   "properties": {
+    "id": "4ab30cbd-4b8f-4b19-a8c1-49a2309fc4f4",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.456247,
+     -2.575719
+    ]
+   },
+   "properties": {
+    "id": "4b645998-36ae-4cfa-aab1-2a60a2788328",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.48154833,
+     -2.55209472
+    ]
+   },
+   "properties": {
+    "id": "50e0c2d7-1be7-4ea7-9804-bd46479e97dd",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413327,
+     -2.538434
+    ]
+   },
+   "properties": {
+    "id": "548007e3-f143-4aab-bf61-9738cf525714",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.414439,
+     -2.536879
+    ]
+   },
+   "properties": {
+    "id": "5a4e811d-fb92-4f32-a8eb-c346078c2e01",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41375,
+     -2.57675
+    ]
+   },
+   "properties": {
+    "id": "5b48fe94-153a-434b-b5c3-a5a7a8932585",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.435597,
+     -2.576834
+    ]
+   },
+   "properties": {
+    "id": "5bebfeed-e32a-4a2a-b747-d27ac861cccc",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.480258,
+     -2.552914
+    ]
+   },
+   "properties": {
+    "id": "5c9fe1a3-48c4-4b4f-aee6-e3e1f3fa80f0",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.412304,
+     -2.536183
+    ]
+   },
+   "properties": {
+    "id": "5cfaa0e7-2379-4bf1-b8fd-5b4e1162a8ad",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.442461,
+     -2.576101
+    ]
+   },
+   "properties": {
+    "id": "5ecc633f-5213-47cb-82fd-4531bc980a6b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413961,
+     -2.538466
+    ]
+   },
+   "properties": {
+    "id": "5f5e9c0f-e203-454d-bc29-4505cee33842",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.458278,
+     -2.572278
+    ]
+   },
+   "properties": {
+    "id": "5f67b23c-cf01-4962-a119-c8671e5cc446",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.447736,
+     -2.558392
+    ]
+   },
+   "properties": {
+    "id": "658a1a26-52e7-4ea6-8c71-3611358bc50a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42554,
+     -2.56659
+    ]
+   },
+   "properties": {
+    "id": "669e7a99-fb86-49bc-b44e-5098956b5ee6",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.441695,
+     -2.5448266
+    ]
+   },
+   "properties": {
+    "id": "67c3d885-ed18-48db-9789-758ede583201",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.460499,
+     -2.591832
+    ]
+   },
+   "properties": {
+    "id": "695a4915-c3b0-4b8b-9363-ac6439befcb9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415577,
+     -2.545457
+    ]
+   },
+   "properties": {
+    "id": "6b7c97d8-fa54-4687-9ee4-6c6cbcd98c71",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.467965,
+     -2.553258
+    ]
+   },
+   "properties": {
+    "id": "6b82a7ba-9765-4af1-b749-4d8f22662561",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.456,
+     -2.5754
+    ]
+   },
+   "properties": {
+    "id": "6cf573cc-a8f6-41af-9451-7bcd75fcbf72",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.412861,
+     -2.559126
+    ]
+   },
+   "properties": {
+    "id": "6dca2719-e743-4e30-b061-b3814df2f428",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.43193,
+     -2.544865
+    ]
+   },
+   "properties": {
+    "id": "6dd5d190-5221-48f3-9cb8-7614279228c0",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41518,
+     -2.57437
+    ]
+   },
+   "properties": {
+    "id": "6e13e1a4-fd6e-4cbf-9f53-3225f25594c3",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41414,
+     -2.57631
+    ]
+   },
+   "properties": {
+    "id": "6e791470-1d94-4462-88b0-314cb05747f3",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42599,
+     -2.56687
+    ]
+   },
+   "properties": {
+    "id": "71392802-338b-4f74-ac60-01b8d4960332",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.48397,
+     -2.55177972
+    ]
+   },
+   "properties": {
+    "id": "73547acd-ecc3-4528-bd9e-d40a027d2538",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.442591,
+     -2.573534
+    ]
+   },
+   "properties": {
+    "id": "735a7387-d4ad-47be-b9d4-42461856bb33",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457858,
+     -2.5743
+    ]
+   },
+   "properties": {
+    "id": "73de84b2-8f1a-4b71-9954-47b102a7dd2a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.461603,
+     -2.594275
+    ]
+   },
+   "properties": {
+    "id": "74fd0b9a-1f0b-468d-8e76-be2518f91bb5",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.420936,
+     -2.550843
+    ]
+   },
+   "properties": {
+    "id": "78252240-0402-4f51-834f-1a0ef3b633b7",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46700583,
+     -2.55293167
+    ]
+   },
+   "properties": {
+    "id": "7901c8bf-3f39-4e35-bc39-c8e54542e0dc",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.428793,
+     -2.546513
+    ]
+   },
+   "properties": {
+    "id": "79904fe1-c06b-45d4-baf5-56509f3fc4e1",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.428737,
+     -2.546306
+    ]
+   },
+   "properties": {
+    "id": "7bf28510-c855-4fd1-809b-6b0abb99bdd0",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.479139,
+     -2.553446
+    ]
+   },
+   "properties": {
+    "id": "7cf3a5eb-59be-483b-82e4-cca07b101197",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.412311,
+     -2.536139
+    ]
+   },
+   "properties": {
+    "id": "7fa25900-97bf-41c5-baa4-4658feaa9266",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.465188,
+     -2.552336
+    ]
+   },
+   "properties": {
+    "id": "83974cea-a997-4958-9ba2-2a1b0896e723",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.410287,
+     -2.561612
+    ]
+   },
+   "properties": {
+    "id": "83f9b58b-befc-4f98-86fd-dc4e4df4c8d6",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4404151,
+     -2.5441056
+    ]
+   },
+   "properties": {
+    "id": "844037d6-28b3-4099-97e4-ecb675d30d5f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41363,
+     -2.57673
+    ]
+   },
+   "properties": {
+    "id": "8514aab6-e42f-4692-9be5-bba0c7b0d717",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448884,
+     -2.556669
+    ]
+   },
+   "properties": {
+    "id": "8781fb7e-0780-409c-bfb4-53ec6a5813d5",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457028,
+     -2.573139
+    ]
+   },
+   "properties": {
+    "id": "88e2a0e1-342e-4352-b4d6-c2355df8891f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.425314,
+     -2.566207
+    ]
+   },
+   "properties": {
+    "id": "89b419cf-ab6d-4837-aa20-079092c1d0d4",
+    "progres_fisik": 0,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.428711,
+     -2.546561
+    ]
+   },
+   "properties": {
+    "id": "8a27c85e-51fd-4797-ba89-e974cd47a6a1",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415955,
+     -2.546678
+    ]
+   },
+   "properties": {
+    "id": "8c4ee2ff-8c05-474c-9d38-370ebced52db",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.477617,
+     -2.552908
+    ]
+   },
+   "properties": {
+    "id": "8c6a8863-aa82-4a32-b0f6-acfed72afb74",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.414444,
+     -2.542222
+    ]
+   },
+   "properties": {
+    "id": "8d287d80-7c3a-47d3-a417-8874ebb9ce71",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.412996,
+     -2.537642
+    ]
+   },
+   "properties": {
+    "id": "8d9fe439-ccac-49cf-b23a-554d5bad58c4",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.481448,
+     -2.551843
+    ]
+   },
+   "properties": {
+    "id": "8def7d68-0634-4d03-a552-32b88300651d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.420284,
+     -2.551173
+    ]
+   },
+   "properties": {
+    "id": "8e05d836-1690-46b4-adf7-9a88a4188391",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.455516,
+     -2.573786
+    ]
+   },
+   "properties": {
+    "id": "8e2bddf4-0a0e-4dae-86e7-e337f631cbc9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415666,
+     -2.545666
+    ]
+   },
+   "properties": {
+    "id": "8f582cba-50d5-41bd-8e8e-6b574bca10f3",
+    "progres_fisik": 30,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.420792,
+     -2.550867
+    ]
+   },
+   "properties": {
+    "id": "9a021b8b-16f1-417f-8e78-caf7ce0a02a2",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41285,
+     -2.57684
+    ]
+   },
+   "properties": {
+    "id": "9a87f8bc-badc-417d-b56e-ca619a1a1c44",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.478957,
+     -2.555824
+    ]
+   },
+   "properties": {
+    "id": "9c536f0f-fad2-44d0-ab1b-f3bcc3c89232",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.453611,
+     -2.579694
+    ]
+   },
+   "properties": {
+    "id": "9c53dec0-7c97-443e-867b-228afddc8c37",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.449222,
+     -2.558111
+    ]
+   },
+   "properties": {
+    "id": "9ccb1164-2234-4d89-9e2e-bf4a0978b81f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42694,
+     -2.56054
+    ]
+   },
+   "properties": {
+    "id": "9d1b5c8a-43e5-43ca-aefc-e4cfe02d752b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.48518,
+     -2.551562
+    ]
+   },
+   "properties": {
+    "id": "9e3d55cf-099a-4679-950b-1c309041db4f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.444018,
+     -2.571811
+    ]
+   },
+   "properties": {
+    "id": "9eee9629-180c-4ed7-81ba-0d7823fbe737",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.427041,
+     -2.547592
+    ]
+   },
+   "properties": {
+    "id": "a162b34f-7f3a-4459-94a6-54e62006c0e6",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.443658,
+     -2.572346
+    ]
+   },
+   "properties": {
+    "id": "a34feb8e-aefc-486e-88a3-7a97366b685e",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46577306,
+     -2.55334306
+    ]
+   },
+   "properties": {
+    "id": "a4321b00-ff17-4487-973b-bd0646830c5d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.441598,
+     -2.544835
+    ]
+   },
+   "properties": {
+    "id": "a5e88ed0-e44c-4acd-8b51-efb0498c566c",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.441999,
+     -2.545888
+    ]
+   },
+   "properties": {
+    "id": "a715659f-561f-4777-a086-a55886c50052",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42427,
+     -2.56698
+    ]
+   },
+   "properties": {
+    "id": "a7c2c206-f72f-4c64-beb4-8d717406684a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.444336,
+     -2.571835
+    ]
+   },
+   "properties": {
+    "id": "a9b50ba3-49b1-46e7-828b-24bcca683e62",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.438318,
+     -2.575752
+    ]
+   },
+   "properties": {
+    "id": "ab193cf6-0211-4230-99b8-876c474b8d15",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.478776,
+     -2.552654
+    ]
+   },
+   "properties": {
+    "id": "af61dc70-c61e-4b4d-9a3e-d5cabd1910df",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.428187,
+     -2.546383
+    ]
+   },
+   "properties": {
+    "id": "b2731a43-8258-4c8f-bfd4-733129afc890",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.469845,
+     -2.553913
+    ]
+   },
+   "properties": {
+    "id": "b2f7ca55-882f-4e82-8d9b-f296919da48c",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.412491,
+     -2.554609
+    ]
+   },
+   "properties": {
+    "id": "b323d604-7c67-4ebd-a7b5-1f966749c14e",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.47136639,
+     -2.55455056
+    ]
+   },
+   "properties": {
+    "id": "b34ea021-0def-419d-9fde-e3dbdd3c969b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.467006,
+     -2.552835
+    ]
+   },
+   "properties": {
+    "id": "b54b7e2a-4061-41ba-be5a-846e17e4ae9d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.416729,
+     -2.554756
+    ]
+   },
+   "properties": {
+    "id": "b634ba2f-f258-4821-a7a0-3c878203ca97",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.436535,
+     -2.576071
+    ]
+   },
+   "properties": {
+    "id": "b9cfbdd1-bee6-44fb-a022-38892ff0d45c",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.44108833,
+     -2.5434266
+    ]
+   },
+   "properties": {
+    "id": "bac57254-7bbe-440e-86e2-383607bbd06a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.449268,
+     -2.559631
+    ]
+   },
+   "properties": {
+    "id": "bb4087bf-5552-48dd-b3d7-b47e2276acd4",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.430161,
+     -2.561106
+    ]
+   },
+   "properties": {
+    "id": "bc8b3e50-e5ea-4d04-b02f-58f41ed26943",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.45891,
+     -2.586691
+    ]
+   },
+   "properties": {
+    "id": "bfd77240-c14e-426e-ae81-4b05eb0fe7d5",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.43155999,
+     -2.54505333
+    ]
+   },
+   "properties": {
+    "id": "c10f67a1-5444-481a-bc4c-bfdc643f6c7b",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.47986611,
+     -2.55479167
+    ]
+   },
+   "properties": {
+    "id": "c113ec4a-0122-447a-865b-0b734824146a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.4604,
+     -2.56954
+    ]
+   },
+   "properties": {
+    "id": "c397e96d-8bd5-4a3b-b06d-a946f8e3eea9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.45928,
+     -2.57191
+    ]
+   },
+   "properties": {
+    "id": "c688d1ca-be5a-4647-a628-efb7806da547",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448532,
+     -2.563845
+    ]
+   },
+   "properties": {
+    "id": "c8bc0e65-e57b-4d4e-9758-9fde708e38ff",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413111,
+     -2.535555
+    ]
+   },
+   "properties": {
+    "id": "ca53927f-c086-4e95-ae3f-7224350ff045",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.416434,
+     -2.547979
+    ]
+   },
+   "properties": {
+    "id": "caa6fa66-17bb-40c1-89a7-080b6af1fc0f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.44905,
+     -2.569178
+    ]
+   },
+   "properties": {
+    "id": "cb74e7d3-d98d-4576-a6a4-2bbb543de367",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.41678,
+     -2.57201
+    ]
+   },
+   "properties": {
+    "id": "cc2d9bc0-eb73-4b6a-bce1-4638fbff0a0f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.420688,
+     -2.551018
+    ]
+   },
+   "properties": {
+    "id": "cc368c8f-8591-434b-bafc-269ea295601f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457604,
+     -2.272331
+    ]
+   },
+   "properties": {
+    "id": "cc55f9ab-48b3-4adf-b3f7-1f5d81405e3a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415888,
+     -2.546555
+    ]
+   },
+   "properties": {
+    "id": "ccf54f44-a483-493c-bfdd-b4a6b0fc572e",
+    "progres_fisik": 0,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.458235,
+     -2.587111
+    ]
+   },
+   "properties": {
+    "id": "ce8a0b83-daa5-4f26-ae34-62b0cb7a1516",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.455409,
+     -2.575732
+    ]
+   },
+   "properties": {
+    "id": "cf3a7269-100b-4b55-b6ce-3daa6a3201e9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413049,
+     -2.536629
+    ]
+   },
+   "properties": {
+    "id": "d026ebb9-32aa-4bfa-b64c-b9b412f9b020",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413221,
+     -2.536771
+    ]
+   },
+   "properties": {
+    "id": "d03f9e92-affb-401a-b211-9b163dc639d6",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.45582,
+     -2.575921
+    ]
+   },
+   "properties": {
+    "id": "d1adab51-322c-4021-84d2-f475f552ef80",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42365,
+     -2.56655
+    ]
+   },
+   "properties": {
+    "id": "d574c91e-dbc7-4a31-9d1a-a5de2cf9296f",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.417483,
+     -2.555323
+    ]
+   },
+   "properties": {
+    "id": "d795256a-6eac-48cd-9010-3a5be1cbd9f8",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42583,
+     -2.56674
+    ]
+   },
+   "properties": {
+    "id": "d799f2f6-556f-4c02-aa02-cace5f769159",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.455786,
+     -2.575482
+    ]
+   },
+   "properties": {
+    "id": "d7ec2067-b508-4132-854b-5c8f8981c4a9",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.456282,
+     -2.575132
+    ]
+   },
+   "properties": {
+    "id": "d988a998-1d2a-434b-aa38-48fabae0b049",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.459405,
+     -2.587028
+    ]
+   },
+   "properties": {
+    "id": "db257375-dcd9-4801-8599-c01438b5e524",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.445018,
+     -2.571973
+    ]
+   },
+   "properties": {
+    "id": "dc2a9fce-821c-49b6-8a51-d0b9c4ba7f9d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.425971,
+     -2.547498
+    ]
+   },
+   "properties": {
+    "id": "dc519af8-b3a9-4c59-905c-4f6f3118b676",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46684,
+     -2.56565
+    ]
+   },
+   "properties": {
+    "id": "df6f88d6-2bc6-4490-b4e7-9d2622326fc2",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42645,
+     -2.55938012
+    ]
+   },
+   "properties": {
+    "id": "e2a80dbe-989a-4a94-a295-0c5ba41db657",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.437749,
+     -2.575864
+    ]
+   },
+   "properties": {
+    "id": "e55b0b23-735d-43c5-8966-dfb1de3aec90",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.433933,
+     -2.543745
+    ]
+   },
+   "properties": {
+    "id": "e5a37ec0-2f97-4df0-a022-24ee82f3b55d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42265,
+     -2.56709
+    ]
+   },
+   "properties": {
+    "id": "e5eb2643-f1db-462b-8907-23dc38c9e343",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.465168,
+     -2.552543
+    ]
+   },
+   "properties": {
+    "id": "e66caf9a-8038-4c48-8792-530356691f2a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.436179,
+     -2.577029
+    ]
+   },
+   "properties": {
+    "id": "e717e6a5-b82e-45b4-a327-57001735f4d8",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.48034639,
+     -2.55286
+    ]
+   },
+   "properties": {
+    "id": "e7768b83-a689-4fb2-8e82-173d1be407aa",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.448999,
+     -2.559555
+    ]
+   },
+   "properties": {
+    "id": "ebc35ab9-f349-4115-88cc-87598b1d9109",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.431841,
+     -2.580441
+    ]
+   },
+   "properties": {
+    "id": "ebc97710-d453-4a0c-976c-70c768b4abf1",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46696556,
+     -2.55289361
+    ]
+   },
+   "properties": {
+    "id": "ebdf6e13-af79-417f-897a-29c710b97173",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457522,
+     -2.584642
+    ]
+   },
+   "properties": {
+    "id": "ebf74262-11e7-43b8-81b0-457393e31971",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.413419,
+     -2.537927
+    ]
+   },
+   "properties": {
+    "id": "ec62097d-0775-432d-a699-2959cf6675f5",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.466925,
+     -2.552962
+    ]
+   },
+   "properties": {
+    "id": "efd97c7d-2913-4bb4-ad93-3c68e8a7720e",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.430156,
+     -2.561122
+    ]
+   },
+   "properties": {
+    "id": "f2c7f1b9-3502-46d1-9c26-6dcf39532c86",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.478352,
+     -2.55238
+    ]
+   },
+   "properties": {
+    "id": "f4805dee-2594-403c-b6db-9aed135cb9cc",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.443111,
+     -2.572444
+    ]
+   },
+   "properties": {
+    "id": "f4f86ecf-0ec1-4b07-9a09-ea6caa3f64fd",
+    "progres_fisik": 30,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.457716,
+     -2.584297
+    ]
+   },
+   "properties": {
+    "id": "f5126ede-2e8e-4d0e-a2af-fc10bfb196fe",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.42206,
+     -2.56784
+    ]
+   },
+   "properties": {
+    "id": "f5f9a048-5039-47bf-b666-7c54c5009477",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.415291,
+     -2.557749
+    ]
+   },
+   "properties": {
+    "id": "f7f594e8-9433-4425-9c9d-ba60854a6a07",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.450365,
+     -2.56936
+    ]
+   },
+   "properties": {
+    "id": "faca3c93-0d5f-4835-ab7b-c40a8f59768a",
+    "progres_fisik": 100,
+    "kecamatan_id": 630707,
+    "kecamatan": "BATANG ALAI SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.598631,
+     -2.560078
+    ]
+   },
+   "properties": {
+    "id": "2ae69252-fe1a-4fbe-92f2-2401f9d4e1e0",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.622892,
+     -2.559124
+    ]
+   },
+   "properties": {
+    "id": "3e76c361-a86d-4895-a117-7233ad2814c3",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.535999,
+     -2.555333
+    ]
+   },
+   "properties": {
+    "id": "3fba1835-3bba-4acb-9974-e32066b8719b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.602247,
+     -2.575963
+    ]
+   },
+   "properties": {
+    "id": "412cf9c1-15b6-4805-9d0c-d46921927800",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.623472,
+     -2.559611
+    ]
+   },
+   "properties": {
+    "id": "4656fb8e-b166-4597-af8d-49efaf523a06",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.621645,
+     -2.559473
+    ]
+   },
+   "properties": {
+    "id": "4c2204cb-d98a-4c4d-bdf3-c08b0479bc88",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.59823,
+     -2.56093
+    ]
+   },
+   "properties": {
+    "id": "663aa7df-77ab-4921-ae8e-a63417e95831",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.621554,
+     -2.559473
+    ]
+   },
+   "properties": {
+    "id": "6c1f728a-9d00-4617-b8e7-797f0bb19781",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.620547,
+     -2.559504
+    ]
+   },
+   "properties": {
+    "id": "76bbdaca-d7f2-4c6d-8d5b-c0b17ef85e6e",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.522777,
+     -2.525333
+    ]
+   },
+   "properties": {
+    "id": "8dffd5f2-3c3b-4c16-9cb9-150403efb79d",
+    "progres_fisik": 30,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.598131,
+     -2.560942
+    ]
+   },
+   "properties": {
+    "id": "a2a5f25e-49f1-4587-b1cf-2d1233182a29",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.596751,
+     -2.560112
+    ]
+   },
+   "properties": {
+    "id": "a4438d26-f2f7-42e3-8887-08d27ab2e2ef",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.515555,
+     2.518999
+    ]
+   },
+   "properties": {
+    "id": "a49e14f3-6ddb-413c-814d-8cf1964ee6d7",
+    "progres_fisik": 0,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": "lat positif (kemungkinan tanda minus hilang)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.598219,
+     -2.560939
+    ]
+   },
+   "properties": {
+    "id": "ac8dff53-89b1-4e7c-b666-0bda104f16cd",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.537222,
+     -2.535333
+    ]
+   },
+   "properties": {
+    "id": "ad12675b-ffa2-4c84-a3d9-24a93a23f46b",
+    "progres_fisik": 30,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.622306,
+     -2.559306
+    ]
+   },
+   "properties": {
+    "id": "b7bb5e11-badb-4d77-b96a-5b07b6c84377",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.602444,
+     -2.576582
+    ]
+   },
+   "properties": {
+    "id": "b7ea9778-f6f7-4785-a6a4-6499c7468812",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.598003,
+     -2.561065
+    ]
+   },
+   "properties": {
+    "id": "c9a2b732-30ca-47d2-9ea4-f8676bb4a834",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.620682,
+     -2.559513
+    ]
+   },
+   "properties": {
+    "id": "c9f43720-f96f-4aa2-a642-b3f074e63d2e",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.602389,
+     -2.57725
+    ]
+   },
+   "properties": {
+    "id": "cbd729b0-aea9-4af4-b68d-27d512345df1",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.620924,
+     -2.559598
+    ]
+   },
+   "properties": {
+    "id": "d0b0301c-d92c-4f4b-92fd-16bbe1987872",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.698355,
+     -2.560608
+    ]
+   },
+   "properties": {
+    "id": "e0ab4cc6-ddef-417b-a335-ad4bd2486300",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.6235,
+     -2.559611
+    ]
+   },
+   "properties": {
+    "id": "e3e8c216-5f1b-4ee2-8c99-6ada90f95868",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.596909,
+     -2.56017
+    ]
+   },
+   "properties": {
+    "id": "e57318b9-8d63-4023-96e0-8a55099ba1d5",
+    "progres_fisik": 100,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.533333,
+     -2.529111
+    ]
+   },
+   "properties": {
+    "id": "ff0feee0-9daf-414b-aacc-0ffa3d7705b7",
+    "progres_fisik": 30,
+    "kecamatan_id": 630710,
+    "kecamatan": "BATANG ALAI TIMUR",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.380237,
+     -2.524938
+    ]
+   },
+   "properties": {
+    "id": "b4287670-ce81-47dd-96ea-44b0f514e129",
+    "progres_fisik": 0,
+    "kecamatan_id": 630708,
+    "kecamatan": "BATANG ALAI UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.402986,
+     -2.486286
+    ]
+   },
+   "properties": {
+    "id": "d03c6071-2754-45d8-b4ac-bd626a3081b2",
+    "progres_fisik": 0,
+    "kecamatan_id": 630708,
+    "kecamatan": "BATANG ALAI UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.404105,
+     -2.495708
+    ]
+   },
+   "properties": {
+    "id": "e370c578-24c3-42ba-b1eb-569f6015b69b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630708,
+    "kecamatan": "BATANG ALAI UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.372555,
+     -2.526665
+    ]
+   },
+   "properties": {
+    "id": "f2469481-462e-47a6-b645-79da081adc2d",
+    "progres_fisik": 0,
+    "kecamatan_id": 630708,
+    "kecamatan": "BATANG ALAI UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.383677,
+     -2.499573
+    ]
+   },
+   "properties": {
+    "id": "f375d16f-1e76-402d-8aa9-1c0710d3dc47",
+    "progres_fisik": 0,
+    "kecamatan_id": 630708,
+    "kecamatan": "BATANG ALAI UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.429388,
+     2.581202
+    ]
+   },
+   "properties": {
+    "id": "38902e8b-c353-41b8-84eb-565d9154b7fb",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": "lat positif (kemungkinan tanda minus hilang)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.440672,
+     -2.600114
+    ]
+   },
+   "properties": {
+    "id": "402f4023-9eb3-49d5-b1eb-b26b2f895fe3",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.427721,
+     -2.582149
+    ]
+   },
+   "properties": {
+    "id": "51700ed6-5653-40a9-bb92-6fef5c09ca7d",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.426527,
+     -2.583015
+    ]
+   },
+   "properties": {
+    "id": "5231c503-4caa-45c4-8a91-719beb6c9767",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.435172,
+     -2.612549
+    ]
+   },
+   "properties": {
+    "id": "7964c2cc-ec6a-4c24-9ff0-9b1be0cdad26",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.452686,
+     -2.608626
+    ]
+   },
+   "properties": {
+    "id": "89030601-0493-40f4-83e0-a7afe512eebd",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.412821,
+     -2.586717
+    ]
+   },
+   "properties": {
+    "id": "9c12b647-7f9d-401a-b95e-a8ee0e8e854d",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.417848,
+     -2.585572
+    ]
+   },
+   "properties": {
+    "id": "9f5acbc9-185f-4328-8063-492e4d169ecc",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.424094,
+     -2.584882
+    ]
+   },
+   "properties": {
+    "id": "ab6c5ccf-3c11-4ca4-b2e8-24c8f857984b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.388036,
+     -2.629864
+    ]
+   },
+   "properties": {
+    "id": "ad2255d3-b365-4177-a1d0-42ebd0703de4",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.424496,
+     -2.607528
+    ]
+   },
+   "properties": {
+    "id": "bd59df1c-8ed7-4803-bca7-257653a7a5b8",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.428508,
+     -2.581345
+    ]
+   },
+   "properties": {
+    "id": "bd82af6a-344d-419e-b8aa-050821812b8f",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.427085,
+     -2.582781
+    ]
+   },
+   "properties": {
+    "id": "dc26db40-5d5c-411e-ac8a-c95b6093cac9",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.414109,
+     -2.587311
+    ]
+   },
+   "properties": {
+    "id": "debaa467-ab18-4754-9dca-ba53f0f3bf06",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.420176,
+     2.621762
+    ]
+   },
+   "properties": {
+    "id": "dfbfcbed-1689-4aca-ace7-8e074eaa4a24",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": "lat positif (kemungkinan tanda minus hilang)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.433645,
+     -2.602067
+    ]
+   },
+   "properties": {
+    "id": "ec8920fa-e8e5-4f5d-be4a-7fb4f6e14a7f",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.419549,
+     -2.586431
+    ]
+   },
+   "properties": {
+    "id": "f81a0210-ea68-48ce-aa37-c2f97f9bd721",
+    "progres_fisik": 0,
+    "kecamatan_id": 630702,
+    "kecamatan": "BATU BENAWA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.323986,
+     -2.679137
+    ]
+   },
+   "properties": {
+    "id": "27146aa4-b906-4411-bfce-78bc1c4cb040",
+    "progres_fisik": 100,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.3279,
+     -2.664514
+    ]
+   },
+   "properties": {
+    "id": "68a4ddc1-8359-4391-a0cf-e8539e8d41e3",
+    "progres_fisik": 100,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.324444,
+     -2.685333
+    ]
+   },
+   "properties": {
+    "id": "7d39ded4-9f1c-44b0-8d03-e6028908dd41",
+    "progres_fisik": 0,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.326641,
+     -2.696116
+    ]
+   },
+   "properties": {
+    "id": "84a387c5-eddd-42d1-95f0-2b954189f0d9",
+    "progres_fisik": 0,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.320555,
+     -2.690888
+    ]
+   },
+   "properties": {
+    "id": "87b42e3b-f92d-456a-b8d2-624a86c50eb1",
+    "progres_fisik": 0,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.32784083,
+     -2.68252472
+    ]
+   },
+   "properties": {
+    "id": "955afd1e-09f6-422b-8bc0-fbccfb211ef8",
+    "progres_fisik": 0,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.32408333,
+     -2.67848556
+    ]
+   },
+   "properties": {
+    "id": "b1e4bdf4-f51c-45a7-aa77-cf45ac7562d4",
+    "progres_fisik": 100,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.32425583,
+     -2.68295167
+    ]
+   },
+   "properties": {
+    "id": "d8ecce0c-3aa1-471e-8e50-590fa1c1a931",
+    "progres_fisik": 0,
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.320555,
+     -2.692222
+    ]
+   },
+   "properties": {
+    "id": "eae8f9cb-5d17-458c-86fe-2115099529a7",
+    "progres_fisik": "",
+    "kecamatan_id": 630701,
+    "kecamatan": "HARUYAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.358529,
+     -2.608671
+    ]
+   },
+   "properties": {
+    "id": "51361142-96b0-4bb0-864f-20f8b17c10e4",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.326197,
+     -2.643995
+    ]
+   },
+   "properties": {
+    "id": "5d66c8a2-a535-429c-b056-ea7468d70a1d",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.303534,
+     -2.673636
+    ]
+   },
+   "properties": {
+    "id": "7a029e2f-9bdb-440f-81cd-f17c62ac03d8",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.352668,
+     -2.612205
+    ]
+   },
+   "properties": {
+    "id": "86ba8e53-0501-458f-80be-665f9f92ea3a",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.287663,
+     -2.642156
+    ]
+   },
+   "properties": {
+    "id": "96bb4447-12c2-4d5f-a7ce-ed7001951828",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.346245,
+     -2.618275
+    ]
+   },
+   "properties": {
+    "id": "d4e7735e-3348-4e19-b1f2-3ac2b63bd51b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.349421,
+     -2.652441
+    ]
+   },
+   "properties": {
+    "id": "dd4064eb-5983-4867-9442-80ab052f888e",
+    "progres_fisik": 0,
+    "kecamatan_id": 630703,
+    "kecamatan": "LABUAN AMAS SELATAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.320381,
+     -2.601881
+    ]
+   },
+   "properties": {
+    "id": "800ae67b-15e3-4522-a134-a1c95d2cda54",
+    "progres_fisik": 0,
+    "kecamatan_id": 630704,
+    "kecamatan": "LABUAN AMAS UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.280431,
+     -2.599821
+    ]
+   },
+   "properties": {
+    "id": "be8270db-6237-4bcc-b2a8-c07e9981c205",
+    "progres_fisik": 0,
+    "kecamatan_id": 630704,
+    "kecamatan": "LABUAN AMAS UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.277088,
+     -2.601881
+    ]
+   },
+   "properties": {
+    "id": "cb50722b-dfb8-4cb5-a29a-210d3b520185",
+    "progres_fisik": 0,
+    "kecamatan_id": 630704,
+    "kecamatan": "LABUAN AMAS UTARA",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.485222,
+     2.474666
+    ]
+   },
+   "properties": {
+    "id": "109375ba-f4fd-4f6e-83ab-3807af48aaca",
+    "progres_fisik": 30,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": "lat positif (kemungkinan tanda minus hilang)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.494111,
+     -2.480702
+    ]
+   },
+   "properties": {
+    "id": "22fde93b-6ac5-46f6-bb2e-18a53c851dcf",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.476122,
+     -2.526312
+    ]
+   },
+   "properties": {
+    "id": "31693497-3255-4bc9-b200-b3503db3378d",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.460583,
+     -2.514595
+    ]
+   },
+   "properties": {
+    "id": "5249a0e2-8c15-4e63-9075-ad86638b6d22",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.488888,
+     -2.486999
+    ]
+   },
+   "properties": {
+    "id": "5c45398a-2b38-42c9-ae1c-1eff284c1099",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.489953,
+     -2.489058
+    ]
+   },
+   "properties": {
+    "id": "615bba52-3ca8-4fa0-b091-49bab8e895d6",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.450222,
+     -2.517737
+    ]
+   },
+   "properties": {
+    "id": "7cfa7538-69e8-4d8a-8ee3-87b1c4c97548",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.46371,
+     -2.51586
+    ]
+   },
+   "properties": {
+    "id": "9b54d3fc-de7b-4beb-88f3-f2038cb0ab5d",
+    "progres_fisik": 100,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.477378,
+     -2.524785
+    ]
+   },
+   "properties": {
+    "id": "9d63ee04-9c04-4c55-8d80-cc7080216293",
+    "progres_fisik": 30,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.450145,
+     -2.515072
+    ]
+   },
+   "properties": {
+    "id": "a00b1f3e-5f81-4782-b9bf-99ebfde1fb9e",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.488888,
+     -2.502333
+    ]
+   },
+   "properties": {
+    "id": "ac3001b2-9a75-47a0-8317-dbecc88a22c3",
+    "progres_fisik": 100,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.486222,
+     -2.492777
+    ]
+   },
+   "properties": {
+    "id": "dfc4e988-8582-4fb2-98c2-d19519a75bab",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.488936,
+     -2.476815
+    ]
+   },
+   "properties": {
+    "id": "edab5ce2-3887-41ba-aa15-86aa42bff125",
+    "progres_fisik": 0,
+    "kecamatan_id": 630711,
+    "kecamatan": "LIMPASU",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.342456,
+     -2.545777
+    ]
+   },
+   "properties": {
+    "id": "00a0af73-e260-4a3c-b814-921b8c2a3da9",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.338115,
+     -2.554594
+    ]
+   },
+   "properties": {
+    "id": "066d3345-3064-42e3-b113-112651af2687",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.340854,
+     -2.564352
+    ]
+   },
+   "properties": {
+    "id": "0dd3bb6e-c8ed-4fa3-91fd-8d9b3089a56f",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.317764,
+     -2.541121
+    ]
+   },
+   "properties": {
+    "id": "0f25fe8e-d14c-43b9-b3b6-f7274653979b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.333241,
+     -2.593871
+    ]
+   },
+   "properties": {
+    "id": "17d8d845-c6c4-411f-bbd2-66435e391f6c",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.309747,
+     -2.544862
+    ]
+   },
+   "properties": {
+    "id": "193d6146-91e2-4d99-a805-b80e78acb778",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.311875,
+     -2.546452
+    ]
+   },
+   "properties": {
+    "id": "1bcff59e-2d6e-4f6e-b641-fa67041b182a",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.305658,
+     -2.541882
+    ]
+   },
+   "properties": {
+    "id": "1be90a4a-340f-44be-bc2d-ed126b44e948",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.314851,
+     -2.552067
+    ]
+   },
+   "properties": {
+    "id": "1c5dca36-d676-4f76-af29-4899b10ee62b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.34096472,
+     -2.57674833
+    ]
+   },
+   "properties": {
+    "id": "22e0b289-458d-4f05-87a8-c98c1f0a1f25",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.343238,
+     -2.559626
+    ]
+   },
+   "properties": {
+    "id": "23c68379-3101-448f-944e-c5a945f7883a",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.333863,
+     -2.564343
+    ]
+   },
+   "properties": {
+    "id": "2da796c6-b76f-4728-be26-86aea7de2ba6",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.323752,
+     -2.554765
+    ]
+   },
+   "properties": {
+    "id": "2dc02165-3e82-4ba3-87e2-df06cd7c81fe",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.349778,
+     -2.553583
+    ]
+   },
+   "properties": {
+    "id": "31b84ddf-aeee-429b-84a0-2b5c2aa95ae9",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.34189444,
+     -2.56559694
+    ]
+   },
+   "properties": {
+    "id": "520c6481-d984-4b08-8825-ce5a44d20767",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.353603,
+     -2.541667
+    ]
+   },
+   "properties": {
+    "id": "56fe13ea-8e97-45e6-b50b-75ea6fbe5978",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.335778,
+     -2.554538
+    ]
+   },
+   "properties": {
+    "id": "5ed49d08-9f2a-4e65-94af-628f5b39b5b7",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.362912,
+     -2.557666
+    ]
+   },
+   "properties": {
+    "id": "60e37321-fcb9-4aec-8dc8-1c3e35f5b96e",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.284379,
+     -2.551175
+    ]
+   },
+   "properties": {
+    "id": "6c3cee55-0b86-40f9-975b-2cf2fdff41f0",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.288693,
+     -2.552173
+    ]
+   },
+   "properties": {
+    "id": "6fe27967-4f3e-469b-838a-1aa49dee4adb",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.314417,
+     -2.55058
+    ]
+   },
+   "properties": {
+    "id": "77bea26e-ab93-409e-9e41-c3ab42810363",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.358528,
+     -2.552799
+    ]
+   },
+   "properties": {
+    "id": "7f9fe30f-a209-418b-b6c4-4e8f12a9d59b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.315238,
+     -2.530618
+    ]
+   },
+   "properties": {
+    "id": "8f080ea4-873d-419d-85a2-8afd26b7e296",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.347611,
+     -2.587461
+    ]
+   },
+   "properties": {
+    "id": "8ffaf082-a5be-4734-a980-66f4ac67fd32",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.30719694,
+     -2.53992278
+    ]
+   },
+   "properties": {
+    "id": "971af75d-560b-42d8-9568-e1aff424801b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.331411,
+     -2.575561
+    ]
+   },
+   "properties": {
+    "id": "a07bf9c7-8be5-4621-a6af-f02b7e98ce87",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.34302222,
+     -2.53375861
+    ]
+   },
+   "properties": {
+    "id": "a580b892-6c2e-4abe-9c0a-543c2db930c4",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.342455,
+     -2.545769
+    ]
+   },
+   "properties": {
+    "id": "b299e884-d90c-411a-9ed8-a34534c30557",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.338738,
+     -2.554482
+    ]
+   },
+   "properties": {
+    "id": "b832206d-7ca1-45ae-b829-3f363a156645",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.32291,
+     -2.55434
+    ]
+   },
+   "properties": {
+    "id": "c341f89b-874d-43c4-a093-e2bb46fa14a4",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.33644889,
+     -2.53139028
+    ]
+   },
+   "properties": {
+    "id": "c41c5755-f4a5-4b0b-aee4-c16427321df5",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.321931,
+     -2.592821
+    ]
+   },
+   "properties": {
+    "id": "cfa2ea47-d026-449c-93c9-1297fe7597f2",
+    "progres_fisik": "",
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.321215,
+     -2.541305
+    ]
+   },
+   "properties": {
+    "id": "e0394766-e3e7-4a04-ad60-a72b5ffc96b7",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.353603,
+     -2.541666
+    ]
+   },
+   "properties": {
+    "id": "ec79e31d-bf05-4c71-924c-d93cf6e170c4",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.342474,
+     -2.537442
+    ]
+   },
+   "properties": {
+    "id": "f8982014-ce20-4a54-903c-ce8ae785659a",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     115.34245222,
+     -2.52894278
+    ]
+   },
+   "properties": {
+    "id": "fe420ac1-1085-43f3-b80d-b5ef3c10ad3b",
+    "progres_fisik": 0,
+    "kecamatan_id": 630705,
+    "kecamatan": "PANDAWAN",
+    "kabupaten": "Hulu Sungai Tengah",
+    "kabkota_id": 6307,
+    "provinsi": "Kalimantan Selatan",
+    "provinsi_id": 63,
+    "tahun": 2026,
+    "catatan_koordinat": ""
+   }
+  }
+ ]
+}

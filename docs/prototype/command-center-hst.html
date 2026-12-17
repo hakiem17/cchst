@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="id" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Command Center Kabupaten Hulu Sungai Tengah</title>
+<meta name="claude:search" content="Halaman Command Center untuk Kabupaten Hulu Sungai Tengah. Pengunjung menggulir adegan 3D tempat pita kartu program melengkung lalu mendarat sebagai grid, kemudian membaca tujuh program kerja prioritas beserta target dan kolom capaian. Tampilan gelap dengan tombol mode terang, dibuat seperti landing page dashboard pemerintah daerah. Draf awal dengan placeholder untuk logo, tautan, dan angka capaian.">
+
+<meta name="description" content="Command Center Kabupaten Hulu Sungai Tengah: pantau tujuh program kerja prioritas pemerintah daerah dalam satu halaman.">
+<meta name="color-scheme" content="dark light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+  /* tema tersimpan dipasang sebelum halaman digambar, agar tidak berkedip */
+  try { var t = localStorage.getItem('hst-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+<style>
+:root{color-scheme:dark;--bg:#0a0a0b;--ink:#f4f1ea;--ink-rgb:244,241,234;--mid:#a3a19b;--line:rgba(244,241,234,.14);--surface:#131316;--link:#8fb4ff}
+[data-theme="light"]{color-scheme:light;--bg:#ffffff;--ink:#0b1d3a;--ink-rgb:11,29,58;--mid:#4a5a75;--line:#dbe3ef;--surface:#f5f8fc;--link:#2457c5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--bg)}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-size:14px;font-weight:500;text-decoration:none}
+.skip:focus{top:12px}
+
+/* ---------- adegan 3D ---------- */
+#track{height:900vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--bg)}
+.hl{position:absolute;left:0;right:0;font-weight:400;font-size:clamp(40px,6.7vw,130px);line-height:1;letter-spacing:-.055em;white-space:nowrap;text-align:center;will-change:transform}
+#l1{top:calc(50% - .98em)}
+#l2{top:calc(50% + .03em)}
+#l1 span,#l2 span{display:inline-block}
+#l1 span{margin-right:15vw}
+#l2 span{margin-left:15vw}
+#cap{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:15em;text-align:center;font-size:clamp(10px,.8vw,13px);font-weight:500;line-height:1.3;letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+.top{position:absolute;left:32px;right:32px;top:26px;display:flex;align-items:center;justify-content:flex-start;pointer-events:none;z-index:2}
+.acts{margin-left:auto}
+#glow{position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(rgba(var(--ink-rgb),.1),rgba(var(--ink-rgb),0))}
+#cross{position:absolute;left:32px;right:32px;top:37.5%;height:1px;background:var(--line)}
+#cross i{position:absolute;left:50%;top:-.62em;margin-left:-.3em;font:400 13px 'IBM Plex Mono',monospace;font-style:normal;color:var(--mid);background:var(--bg);padding:0 .3em;line-height:1.2}
+.logo{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:600;letter-spacing:.09em;text-decoration:none;pointer-events:auto}
+/* GANTI: ganti kotak "HST" ini dengan logo kabupaten (img atau svg) */
+.logo b{display:grid;place-items:center;width:34px;height:34px;border:1px solid rgba(var(--ink-rgb),.55);border-radius:50%;font-size:10px;letter-spacing:.04em}
+.acts{display:flex;align-items:center;gap:7px;pointer-events:auto}
+.acts a,.acts button{display:flex;align-items:center;gap:9px;height:36px;padding:0 15px;border:1px solid rgba(var(--ink-rgb),.55);border-radius:99px;background:transparent;color:var(--ink);text-decoration:none;font:500 12px 'Inter Tight',system-ui,sans-serif;letter-spacing:.06em;cursor:pointer;transition:background .2s,color .2s}
+.acts a:hover,.acts button:hover{background:var(--ink);color:var(--bg)}
+.acts i{width:6px;height:6px;border-radius:50%;background:currentColor}
+#hint{position:absolute;left:50%;top:33px;transform:translateX(-50%);font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;color:var(--ink);text-decoration:none;padding-bottom:6px;border-bottom:1px solid var(--line);z-index:2;white-space:nowrap}
+.bot{position:absolute;left:32px;right:32px;bottom:26px;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;font-size:13px;line-height:1.4;pointer-events:none;z-index:2}
+.bot p{color:var(--ink);max-width:22em}
+.bot .mid{font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em}
+.bot .mid s{text-decoration:none;color:var(--mid);margin:0 .9em}
+.bot .r{justify-self:end;display:flex;gap:12px;align-items:center;font:400 11.5px 'IBM Plex Mono',monospace;letter-spacing:.06em;text-decoration:none;pointer-events:auto}
+.bot .r:after{content:"";width:22px;height:1px;background:var(--ink)}
+#rule{position:absolute;left:3.5vw;right:3.5vw;top:50%;height:1px;background:var(--line);transform-origin:left;transform:scaleX(0)}
+#name{position:absolute;left:0;top:0;padding:6px 11px;background:var(--ink);color:var(--bg);border-radius:99px;font-size:11.5px;font-weight:600;letter-spacing:.04em;pointer-events:none;opacity:0;transition:opacity .16s;white-space:nowrap;z-index:3}
+@media (max-width:900px){.bot{grid-template-columns:1fr auto}.bot .mid{display:none}}
+@media (max-width:760px){
+  .top{left:18px;right:18px;top:18px}.bot{left:18px;right:18px;bottom:18px}
+  #hint{display:none}.bot p{max-width:17em;font-size:12px}
+  .logo span{display:none}
+}
+/* tanpa gerak: grid akhir langsung tampil */
+.reduce #track{height:100vh;height:100svh}
+.reduce #hint,.reduce #cross,.reduce #glow{display:none}
+.reduce .stage::before{content:"Menyala untuk Hulu Sungai Tengah";position:absolute;left:0;right:0;top:clamp(88px,12vh,140px);text-align:center;font-size:clamp(28px,4.2vw,58px);font-weight:500;letter-spacing:-.035em;line-height:1.1;padding:0 24px;z-index:1}
+/* tanpa WebGL: judul biasa */
+.nogl #track{height:auto}
+.nogl .stage{position:relative;height:auto;min-height:70svh;display:grid;place-content:center;padding:110px 0 90px}
+.nogl .hl{position:static;transform:none!important;white-space:normal;padding:0 24px}
+.nogl #l1 span,.nogl #l2 span{margin:0}
+.nogl #cap,.nogl #glow,.nogl #cross,.nogl #rule,.nogl #gl{display:none}
+
+/* ---------- isi halaman ---------- */
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5.7vw,82px)}
+.sec{padding:clamp(64px,9vw,112px) 0;background:var(--bg);position:relative}
+.eyebrow{font:500 12px 'IBM Plex Mono',monospace;letter-spacing:.08em;color:var(--mid);text-transform:uppercase}
+h2{font-size:clamp(30px,4.2vw,58px);line-height:1.08;letter-spacing:-.035em;font-weight:500;margin:14px 0 18px;max-width:18ch;text-wrap:balance}
+.lead{max-width:60ch;color:var(--mid);font-size:18px;line-height:1.55}
+.prog-grid{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:16px;margin-top:48px}
+.prog{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:14px;scroll-margin-top:32px}
+.prog .no{width:48px;height:48px;border-radius:12px;background:var(--c);color:var(--on);display:grid;place-items:center;font-weight:600;font-size:22px}
+.prog h3{font-size:22px;line-height:1.2;letter-spacing:-.02em;font-weight:600}
+.prog p{color:var(--mid);font-size:16px;line-height:1.5}
+.meter{margin-top:auto;padding-top:10px}
+.meter-top{display:flex;justify-content:space-between;gap:12px;font:500 13px 'IBM Plex Mono',monospace;color:var(--mid);font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;width:var(--v,0%);background:color-mix(in srgb,var(--c) 62%,var(--ink));border-radius:inherit}
+.sec.alt{background:var(--surface)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:12px;height:52px;padding:0 26px;border-radius:99px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:16px;font-weight:500;text-decoration:none;transition:background .2s,color .2s}
+.btn:hover{background:transparent;color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--ink)}
+footer.foot{border-top:1px solid var(--line);padding:32px 0 40px;background:var(--bg);color:var(--mid);font-size:14px;line-height:1.5}
+footer.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.live{display:inline-flex;align-items:center;gap:8px}
+.live i{width:8px;height:8px;border-radius:50%;background:#2e9e5b}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#program">Lewati ke program prioritas</a>
+
+<div id="track">
+  <main class="stage" id="stage">
+    <h1 aria-label="Menyala untuk Hulu Sungai Tengah">
+      <div class="hl" id="l1" aria-hidden="true"><span>MENYALA</span></div>
+      <div class="hl" id="l2" aria-hidden="true"><span>UNTUK HST</span></div>
+    </h1>
+    <div id="cap">Tujuh program kerja prioritas Kabupaten Hulu Sungai Tengah.</div>
+    <div id="glow"></div>
+    <div id="cross"><i>+</i></div>
+    <div id="rule"></div>
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <header class="top">
+      <a class="logo" href="#" aria-label="Command Center HST, ke atas"><b aria-hidden="true">HST</b><span>COMMAND CENTER</span></a>
+      <nav class="acts" aria-label="Akses cepat">
+        <!-- GANTI: tautan SSO -->
+        <a href="#" id="sso"><i></i>LOGIN SSO</a>
+        <button type="button" id="theme" aria-pressed="false" aria-label="Mode terang"><span>GELAP</span></button>
+      </nav>
+    </header>
+    <a id="hint" href="#program">LIHAT 7 PROGRAM &nbsp;↓</a>
+    <footer class="bot">
+      <p>Pantau tujuh program kerja prioritas Pemerintah Kabupaten Hulu Sungai Tengah dalam satu halaman.</p>
+      <div class="mid">PENDIDIKAN<s>/</s>KESEHATAN<s>/</s>INFRASTRUKTUR<s>/</s>PERTANIAN</div>
+      <!-- GANTI: tautan dashboard -->
+      <a class="r" href="#" id="dash">BUKA DASHBOARD</a>
+    </footer>
+    <div id="name"></div>
+  </main>
+</div>
+
+<section class="sec" id="program" aria-labelledby="program-h">
+  <div class="wrap">
+    <p class="eyebrow">Program kerja prioritas</p>
+    <h2 id="program-h">Tujuh program untuk Hulu Sungai Tengah</h2>
+    <p class="lead">Target tiap program dan capaiannya. Angka capaian diisi dari data resmi; yang belum terisi ditandai sebagai belum diisi.</p>
+
+    <!--
+      SUMBER DATA TUNGGAL: teks di kartu ini dibaca juga oleh adegan 3D.
+      - Warna kartu: --c (warna program), --on (warna teks di atasnya).
+      - Capaian: isi data-capaian dengan angka 0-100 (contoh "57.6"). Kosong = "Belum diisi".
+    -->
+    <ol class="prog-grid">
+      <li class="prog" id="program-1" style="--c:#F5B800;--on:#0b1d3a" data-no="1" data-capaian="66.15">
+        <span class="no" aria-hidden="true">1</span>
+        <h3>Menyala Warganya!</h3>
+        <p>Melakukan 1.000 bedah rumah / tahun.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+      <li class="prog" id="program-2" style="--c:#C62828;--on:#ffffff" data-no="2" data-capaian="">
+        <span class="no" aria-hidden="true">2</span>
+        <h3>Menyala Anak Mudanya!</h3>
+        <p>Memberikan beasiswa 1.000 santri.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+      <li class="prog" id="program-3" style="--c:#0B6FB8;--on:#ffffff" data-no="3" data-capaian="">
+        <span class="no" aria-hidden="true">3</span>
+        <h3>Menyala Kesejahteraannya!</h3>
+        <p>Program intervensi penurunan dan penanggulangan kemiskinan secara terpadu di Kabupaten Hulu Sungai Tengah.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+      <li class="prog" id="program-4" style="--c:#2E7D32;--on:#ffffff" data-no="4" data-capaian="36.59">
+        <span class="no" aria-hidden="true">4</span>
+        <h3>Menyala Kesehatan Warganya!</h3>
+        <p>Mengoptimalkan pelayanan pengobatan gratis untuk seluruh masyarakat Hulu Sungai Tengah.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+      <li class="prog" id="program-5" style="--c:#B0225B;--on:#ffffff" data-no="5" data-capaian="">
+        <span class="no" aria-hidden="true">5</span>
+        <h3>Menyala Infrastrukturnya!</h3>
+        <p>Pemerataan perbaikan jalan dan menyediakan penerangan jalan di setiap desa.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+      <li class="prog" id="program-6" style="--c:#0B3C8C;--on:#ffffff" data-no="6" data-capaian="">
+        <span class="no" aria-hidden="true">6</span>
+        <h3>Menyala Para Petaninya!</h3>
+        <p>Pembangunan bendungan untuk pengairan pertanian.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+      <li class="prog" id="program-7" style="--c:#A9C4DE;--on:#0b1d3a" data-no="7" data-capaian="">
+        <span class="no" aria-hidden="true">7</span>
+        <!-- GANTI: judul program 7 belum ada di infografis -->
+        <h3>Judul program 7</h3>
+        <p>Mengoptimalkan perbaikan lahan-lahan pertanian yang tidak produktif, untuk bisa difungsikan kembali secara lebih baik dan penuh manfaat.</p>
+        <div class="meter"><div class="meter-top"><span>Capaian</span><span class="val">Belum diisi</span></div><div class="bar" aria-hidden="true"><i></i></div></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec alt" id="dashboard" aria-labelledby="dash-h">
+  <div class="wrap">
+    <p class="eyebrow">Dashboard</p>
+    <h2 id="dash-h">Lihat data selengkapnya</h2>
+    <p class="lead">Dashboard memuat data program secara rinci. Pegawai masuk lewat SSO.</p>
+    <div class="btns">
+      <!-- GANTI: tautan dashboard dan SSO -->
+      <a class="btn" href="#" id="dash2">Buka Dashboard</a>
+      <a class="btn ghost" href="#" id="sso2">Login SSO pegawai</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>Dikelola Dinas Komunikasi, Informatika, Statistik dan Persandian Kabupaten Hulu Sungai Tengah · © 2026</p>
+    <p class="live"><i aria-hidden="true"></i>Sistem aktif</p>
+  </div>
+</footer>
+
+<script type="module">
+import * as THREE from 'three';
+
+const $ = id => document.getElementById(id);
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const mix = (a, b, t) => a + (b - a) * t;
+const ease = t => t * t * (3 - 2 * t);
+const out = t => 1 - (1 - t) ** 3;
+const span = (p, a, b) => clamp((p - a) / (b - a));
+const root = document.documentElement;
+const REDUCE = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- tema ---------- */
+const themeBtn = $('theme');
+function syncTheme() {
+  const light = root.dataset.theme === 'light';
+  themeBtn.setAttribute('aria-pressed', String(light));
+  themeBtn.setAttribute('aria-label', light ? 'Mode terang aktif. Ganti ke gelap' : 'Mode gelap aktif. Ganti ke terang');
+  themeBtn.firstElementChild.textContent = light ? 'TERANG' : 'GELAP';
+}
+themeBtn.addEventListener('click', () => {
+  root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+  try { localStorage.setItem('hst-theme', root.dataset.theme); } catch (e) {}
+  syncTheme();
+});
+syncTheme();
+
+/* ---------- data program: dibaca dari HTML ---------- */
+const items = [...document.querySelectorAll('.prog')].map(li => {
+  const cs = getComputedStyle(li);
+  const raw = (li.dataset.capaian || '').replace(',', '.').trim();
+  const n = raw === '' ? NaN : parseFloat(raw);
+  if (Number.isFinite(n)) {
+    const v = clamp(n, 0, 100);
+    li.querySelector('.val').textContent = v.toLocaleString('id-ID') + '%';
+    li.querySelector('.bar').style.setProperty('--v', v + '%');
+  }
+  return {no: li.dataset.no, judul: li.querySelector('h3').textContent.trim(), warna: cs.getPropertyValue('--c').trim(), teks: cs.getPropertyValue('--on').trim(), anchor: li.id};
+});
+items.push({cta: true, no: '→', judul: 'Buka Dashboard', warna: '#0b1d3a', teks: '#ffffff', anchor: 'dashboard'});
+
+function scene3d() {
+  const canvas = $('gl');
+  const renderer = new THREE.WebGLRenderer({canvas, antialias: true, alpha: true});
+  renderer.setClearColor(0, 0);
+  renderer.outputColorSpace = THREE.LinearSRGBColorSpace;
+  const scene = new THREE.Scene();
+  const FOV = 35, camera = new THREE.PerspectiveCamera(FOV, 1, .1, 100);
+  let dirty = true;
+
+  /* ---------- jalur pita ---------- */
+  let path, PATH_L = 1;
+  const SAMPLES = 1200, pathP = [], pathT = [];
+  const PH0 = -1.5, PH1 = Math.PI * 2 + 1.35;
+  function buildPath() {
+    const pts = [];
+    for (let i = 0; i <= 160; i++) {
+      const t = i / 160, ph = mix(PH0, PH1, t), cs = Math.cos(ph), u = 2 * t - 1;
+      const depth = cs > 0 ? 7.6 + 16.4 * cs ** .9 : 7.6 + 2.2 * cs;
+      const edge = .84 + .5 * span(.14 - t, 0, .14) + .8 * span(t, .84, 1);
+      pts.push(new THREE.Vector3(edge * Math.sin(ph) * depth * .561, .5 * Math.sign(u) * Math.abs(u) ** 1.4 * depth * .63, -depth));
+    }
+    path = new THREE.CatmullRomCurve3(pts, false, 'centripetal');
+    path.arcLengthDivisions = 1500;
+    PATH_L = path.getLength(); pathP.length = pathT.length = 0;
+    for (let i = 0; i <= SAMPLES; i++) { const u = i / SAMPLES; pathP.push(path.getPointAt(u)); pathT.push(path.getTangentAt(u)); }
+  }
+  const at = (s, op, ot) => {
+    const f = clamp(s / PATH_L) * SAMPLES, i = Math.min(SAMPLES - 1, Math.floor(f)), k = f - i;
+    op.lerpVectors(pathP[i], pathP[i + 1], k); ot.lerpVectors(pathT[i], pathT[i + 1], k).normalize();
+  };
+
+  /* ---------- kartu: tekstur digambar dari data program ---------- */
+  const CARD_W = 2.1, CARD_H = 1.32, GAP = .03, STEP = CARD_W + GAP, NX = 28, NY = 3;
+  const TW = 840, TH = 528;
+  const vs = `varying vec2 vUv;void main(){vUv=uv;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}`;
+  const fs = `uniform sampler2D map;uniform float aspect,radius;varying vec2 vUv;
+void main(){
+  vec2 q=(abs(vUv-.5)-.5)*vec2(aspect,1.)+radius;
+  float d=length(max(q,0.))+min(max(q.x,q.y),0.)-radius;
+  float px=fwidth(d),a=1.-smoothstep(-px,px,d);
+  if(a<.01)discard;
+  vec2 uv=vUv;if(!gl_FrontFacing)uv.x=1.-uv.x;
+  vec3 c=texture2D(map,uv).rgb;
+  float edge=smoothstep(-.012-px,-.012,d);
+  gl_FragColor=vec4(mix(c,vec3(1.),edge*.1),a);
+}`;
+  function wrapText(g, text, maxW) {
+    const lines = []; let line = '';
+    for (const w of text.split(/\s+/)) {
+      const t = line ? line + ' ' + w : w;
+      if (g.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t;
+    }
+    lines.push(line); return lines;
+  }
+  function paint(c, d) {
+    const g = c.ctx;
+    g.clearRect(0, 0, TW, TH);
+    g.fillStyle = d.warna; g.fillRect(0, 0, TW, TH);
+    if (d.cta) { g.strokeStyle = 'rgba(255,255,255,.55)'; g.lineWidth = 4; g.strokeRect(2, 2, TW - 4, TH - 4); }
+    g.fillStyle = d.teks; g.textBaseline = 'alphabetic';
+    g.font = '500 30px "IBM Plex Mono", ui-monospace, monospace';
+    g.fillText(d.cta ? 'COMMAND CENTER HST' : 'PROGRAM PRIORITAS', 48, 72);
+    g.font = '600 230px "Inter Tight", system-ui, sans-serif';
+    g.fillText(d.no, 40, 300);
+    g.font = '600 58px "Inter Tight", system-ui, sans-serif';
+    const lines = wrapText(g, d.judul, TW - 96).slice(0, 3), lh = 64;
+    const y0 = TH - 48 - (lines.length - 1) * lh;
+    lines.forEach((l, k) => g.fillText(l, 48, y0 + k * lh));
+    c.tex.needsUpdate = true; dirty = true;
+  }
+  const cards = items.map((d, i) => {
+    const cv = document.createElement('canvas'); cv.width = TW; cv.height = TH;
+    const tex = new THREE.CanvasTexture(cv);
+    tex.colorSpace = THREE.NoColorSpace; tex.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+    const geo = new THREE.PlaneGeometry(1, 1, NX, NY);
+    const mat = new THREE.ShaderMaterial({vertexShader: vs, fragmentShader: fs, transparent: true, side: THREE.DoubleSide,
+      uniforms: {map: {value: tex}, aspect: {value: CARD_W / CARD_H}, radius: {value: .018}}});
+    const mesh = new THREE.Mesh(geo, mat); mesh.frustumCulled = false; scene.add(mesh);
+    const c = {i, d, cv, ctx: cv.getContext('2d'), tex, geo, mat, mesh, rect: null};
+    paint(c, d); return c;
+  });
+  /* gambar ulang setelah font siap, supaya teks kartu memakai Inter Tight */
+  if (document.fonts && document.fonts.ready) document.fonts.load('600 58px "Inter Tight"').then(() => document.fonts.ready).then(() => cards.forEach(c => paint(c, c.d))).catch(() => {});
+
+  /* ---------- tata letak ---------- */
+  const GZ = 8;
+  let W = 1, H = 1, asp = 1, cols = 4, rows = 2, tanH = .3153;
+  function resize() {
+    W = innerWidth; H = innerHeight; asp = W / H;
+    renderer.setPixelRatio(Math.min(devicePixelRatio, 2)); renderer.setSize(W, H, false);
+    camera.aspect = asp; camera.fov = asp < 16 / 9 ? Math.atan(.561 / asp) * 360 / Math.PI : FOV; camera.updateProjectionMatrix();
+    tanH = Math.tan(camera.fov * Math.PI / 360);
+    cols = asp < .9 ? 2 : 4; rows = asp < .9 ? 4 : 2;
+    dirty = true;
+  }
+  addEventListener('resize', resize); resize(); buildPath();
+  function grid(i) {
+    const vh = 2 * GZ * tanH, vw = vh * asp, gw = vw * (cols === 4 ? .8 : .88), gap = gw * .017;
+    const cw = (gw - gap * (cols - 1)) / cols, ch = cw / (CARD_W / CARD_H), gh = ch * rows + gap * 1.6 * (rows - 1);
+    const c = i % cols, r = Math.floor(i / cols);
+    return {x: -gw / 2 + cw / 2 + c * (cw + gap), y: gh / 2 - ch / 2 - r * (ch + gap * 1.6), w: cw, h: ch, vw, vh, c, r};
+  }
+
+  /* ---------- scroll ---------- */
+  let target = REDUCE ? 1 : 0, p = target;
+  const readScroll = () => { const t = $('track'); target = clamp(scrollY / Math.max(1, t.offsetHeight - innerHeight)); };
+  if (!REDUCE) { addEventListener('scroll', readScroll, {passive: true}); readScroll(); }
+
+  /* ---------- pose ---------- */
+  const op = new THREE.Vector3(), ot = new THREE.Vector3(), up = new THREE.Vector3(), Y = new THREE.Vector3(0, 1, 0), vp = new THREE.Vector3();
+  function poseRibbon(c, head) {
+    const pos = c.geo.attributes.position, centre = head - c.i * STEP;
+    for (let iy = 0; iy <= NY; iy++) for (let ix = 0; ix <= NX; ix++) {
+      const k = iy * (NX + 1) + ix, lu = ix / NX - .5, lv = .5 - iy / NY;
+      at(centre + lu * CARD_W, op, ot);
+      up.copy(Y).addScaledVector(ot, -Y.dot(ot)).normalize();
+      vp.copy(op).addScaledVector(up, lv * CARD_H);
+      pos.setXYZ(k, vp.x, vp.y, vp.z);
+    }
+    pos.needsUpdate = true;
+  }
+  function poseGrid(c, q) {
+    const g = grid(c.i), pos = c.geo.attributes.position;
+    const dxk = g.c - (cols - 1) / 2, dy = g.r < rows / 2 ? 1 : -1, inner = g.c > 0 && g.c < cols - 1;
+    const ox = dxk * 1.2 * g.vw * .62 * (1 - q), oy = dy * g.vh * (inner ? .95 : .34) * (1 - q), tilt = (1 - q) * .22 * (dxk || .5) * dy;
+    const cs = Math.cos(tilt), sn = Math.sin(tilt);
+    for (let iy = 0; iy <= NY; iy++) for (let ix = 0; ix <= NX; ix++) {
+      const k = iy * (NX + 1) + ix, x = (ix / NX - .5) * g.w, y = (.5 - iy / NY) * g.h;
+      pos.setXYZ(k, g.x + ox + x * cs - y * sn, g.y + oy + x * sn + y * cs, -GZ - (1 - q) * .6 * Math.sin(ix / NX * Math.PI));
+    }
+    pos.needsUpdate = true;
+    c.rect = g;
+  }
+
+  const RIB_A = .14, RIB_B = .63, TOTAL = () => PATH_L + cards.length * STEP;
+  function render() {
+    const pp = p;
+    const rise = 1 - out(span(pp, 0, .12));
+    /* di layar sempit teks perlu jalan lebih jauh agar benar-benar keluar dari layar */
+    const run = mix(-50, W < 760 ? 120 : 76, span(pp, 0, .58));
+    $('l1').style.transform = `translate3d(${run}vw,${rise * 34}vh,0)`;
+    $('l2').style.transform = `translate3d(${-run}vw,${rise * 34}vh,0)`;
+    /* keterangan tengah memudar sebelum dua baris judul berpapasan (sekitar p .24) */
+    $('cap').style.opacity = 1 - span(pp, .08, .15);
+    $('cap').style.transform = `translate(-50%,calc(-50% + ${rise * 34}vh))`;
+    /* teks bawah minggir selagi pita lewat, kembali setelah kartu mendarat */
+    const botA = clamp(1 - ease(span(pp, .09, .15)) + ease(span(pp, .62, .72)));
+    botP.style.opacity = botA; botMid.style.opacity = botA;
+    const intro = 1 - span(pp, 0, .05);
+    for (const id of ['hint', 'cross', 'glow']) $(id).style.opacity = intro;
+    $('hint').style.pointerEvents = intro < .5 ? 'none' : 'auto';
+    $('rule').style.transform = `scaleX(${ease(span(pp, .72, .86))})`;
+    const pr = span(pp, RIB_A, RIB_B), head = mix(0, TOTAL(), pr);
+    for (const c of cards) {
+      const s = head - c.i * STEP, end = PATH_L - CARD_W;
+      if (s < end) {
+        c.mesh.visible = s > CARD_W; c.rect = null;
+        if (c.mesh.visible) poseRibbon(c, head);
+      } else if (c.i < cols * rows) {
+        const st = mix(RIB_A, RIB_B, (end + c.i * STEP) / TOTAL()), q = out(span(pp, st, st + .13));
+        c.mesh.visible = q > .001;
+        if (c.mesh.visible) poseGrid(c, q); else c.rect = null;
+      } else { c.mesh.visible = false; c.rect = null; }
+    }
+    renderer.render(scene, camera);
+  }
+
+  /* ---------- sorot dan klik kartu di grid ---------- */
+  const nameEl = $('name'), stage = $('stage');
+  const botP = document.querySelector('.bot p'), botMid = document.querySelector('.bot .mid');
+  function hitAt(e) {
+    if (p <= .86) return null;
+    const nx = e.clientX / W - .5, ny = .5 - e.clientY / H;
+    let hit = null;
+    for (const c of cards) { const g = c.rect; if (!g) continue; const x = nx * g.vw, y = ny * g.vh; if (Math.abs(x - g.x) < g.w / 2 && Math.abs(y - g.y) < g.h / 2) hit = c; }
+    return hit;
+  }
+  stage.addEventListener('pointermove', e => {
+    const hit = hitAt(e);
+    nameEl.style.opacity = hit ? 1 : 0;
+    stage.style.cursor = hit ? 'pointer' : '';
+    if (hit) { nameEl.textContent = hit.d.judul; nameEl.style.transform = `translate(${e.clientX + 14}px,${e.clientY + 16}px)`; }
+  });
+  stage.addEventListener('click', e => {
+    if (e.target.closest('a,button')) return;
+    const hit = hitAt(e);
+    if (hit) { const el = $(hit.d.anchor); if (el) el.scrollIntoView({block: 'center'}); }
+  });
+
+  /* ---------- loop ---------- */
+  let last = -1;
+  function loop() {
+    if (!REDUCE && !document.hidden) { p += (target - p) * .09; if (Math.abs(target - p) < .00005) p = target; }
+    if (p !== last || dirty) { render(); last = p; dirty = false; }
+    requestAnimationFrame(loop);
+  }
+  loop();
+}
+
+if (REDUCE) document.body.classList.add('reduce');
+try { scene3d(); } catch (err) { document.body.classList.add('nogl'); console.warn('WebGL tidak tersedia, memakai tampilan biasa.', err); }
+
+/* tautan: satu tempat untuk mengganti URL dashboard dan SSO */
+const LINKS = {dashboard: '/dashboard?tab=tab1', sso: '/login'};
+for (const [ids, url] of [[['dash', 'dash2'], LINKS.dashboard], [['sso', 'sso2'], LINKS.sso]]) for (const id of ids) $(id).setAttribute('href', url);
+</script>
+</body>
+</html>
